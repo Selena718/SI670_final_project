@@ -7,11 +7,10 @@ feedback #1: "do an exploration of feature importance".)
 Two views, from two model families, so we can compare them:
 
 1. Ridge coefficients.
-   All numeric inputs are standardized, so a coefficient means
-   "change in the prediction (pp) when this input goes up by one standard
-   deviation". Bigger absolute value = bigger effect inside the model.
-   For one-hot columns, the coefficient compares that category with the
-   others.
+   The direction and magnitude of associations within the model. All numeric inputs are standardized. 
+   A coefficient represents the predicted change in percentage points for a one-standard-deviation increase,
+   holding other inputs fixed. Bigger absolute value = bigger effect inside the model.
+   For one-hot columns, the coefficient compares that category with the others.
 
 2. Tree feature importances (random forest, gradient boosting).
    How much each input reduced the error across all splits in all trees.
@@ -39,7 +38,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
+import config as C
 
 
 def _base_feature(name: str, categorical_cols: list) -> str:
@@ -91,12 +90,10 @@ def grouped_importance(table: pd.DataFrame) -> pd.DataFrame:
     """
     Add up |value| of all columns that come from the same original feature.
 
-    Caveat to mention in the report: for Ridge, a categorical feature with
-    many levels (state has ~54 one-hot columns) collects many small
-    coefficients, so its summed share looks large partly because it has
-    many columns. The n_columns field shows how many columns were added up.
-    Tree importances are less affected, which is one reason we compare the
-    two model families side by side.
+    For Ridge, a categorical feature with many levels (state has ~54 one-hot columns) 
+    may receive larger totals simply because they have more columns. 
+    The n_columns field shows how many columns were added up.
+    Comparatively, tree importances are less affected, which is one reason we compare the two model families side by side.
     """
     g = table.groupby("feature")["abs_value"].agg(["sum", "size"])
     out = pd.DataFrame({"feature": g.index,

@@ -95,7 +95,7 @@ CENSUS_REGION = {
 TERRITORY_REGION = "Territory"
 
 # ---------------------------------------------------------------------------
-# 4. How we define a "subgroup"  (professor's feedback #1)
+# 4. How we define a "subgroup"
 # ---------------------------------------------------------------------------
 # CDC already splits each state into groups along ONE dimension at a time
 # (sex, age, education, income, race/ethnicity) plus a "Total" row.
@@ -140,7 +140,7 @@ FFILL_LIMIT_YEARS = 3
 # Training uses target years up to (first test year - HORIZON), so that
 # every training label was already observed when a test forecast is made.
 # Example: if the data ends in 2024 -> test targets 2023, 2024;
-#          training targets <= 2021 (matches the proposal).
+#          training targets <= 2021.
 N_TEST_TARGET_YEARS = 2
 
 # A test row counts as "reliable" if its 95% CI is at most this wide
@@ -155,7 +155,7 @@ N_CV_FOLDS = 5              # 5-fold cross-validation (GroupKFold)
 
 # What defines a "group" in GroupKFold.
 #   "state"    -> all subgroups of one state are in the same fold (strictest).
-#   "subgroup" -> each state-subgroup is kept in one fold (what the proposal says).
+#   "subgroup" -> each state-subgroup is kept in one fold.
 # We default to "state" because the subgroups of one state share the same
 # survey respondents (a person is in a Sex row AND an Income row), so
 # splitting a state across folds would let information slip between them.

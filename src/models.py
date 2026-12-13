@@ -42,7 +42,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
+import config as C
 
 # LightGBM is optional. If it is not installed, we use sklearn's
 # HistGradientBoosting instead (same idea: boosted trees on binned features).
@@ -133,7 +133,7 @@ def regression_models() -> dict:
 
 def classification_models() -> dict:
     """
-    Same families for the "will it rise by >= 2 pp?" task.
+    Define classifiers for predicting whether obesity rises by at least 2 pp.
     Rising cases are the minority class (about 29% of rows), so models that
     support it use class_weight="balanced": mistakes on that class cost more.
     """

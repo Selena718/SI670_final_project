@@ -17,7 +17,7 @@ from t-4 to t and subtract the row's own average:
 k-means then groups rows with similar shapes. Typical clusters are things
 like "flat", "steady rise", "falling", "jumped recently".
 
-How we avoid leakage  (professor's feedback #2)
+How we avoid leakage
 -----------------------------------------------
 1. The inputs are ONLY obesity at t-4 ... t. The target (year t+2) is never
    part of the clustering input, so the cluster label carries no
@@ -39,8 +39,8 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
-from src.features import TRAJ_COLS  # noqa: E402
+import config as C
+from src.features import TRAJ_COLS
 
 # Label for rows whose window has too few real values to have a shape.
 NO_HISTORY = "insufficient_history"

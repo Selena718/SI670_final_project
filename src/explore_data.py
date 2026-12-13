@@ -18,13 +18,13 @@ import sys
 from pathlib import Path
 
 import matplotlib
-matplotlib.use("Agg")  # draw to files, no window needed (works on any computer)
+matplotlib.use("Agg")  # draw to files, no window needed
 import matplotlib.pyplot as plt
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
-from src.data_prep import load_raw, clean_long  # noqa: E402
+import config as C
+from src.data_prep import load_raw, clean_long
 
 
 def main():
@@ -35,7 +35,7 @@ def main():
 
     # ------------------------------------------------------------------
     # 1. Every question in the file. Use this to check QUESTION_NAMES in
-    #    config.py: the labels there should match the question text here.
+    #    config.py
     # ------------------------------------------------------------------
     questions = (raw.groupby(["questionid", "question"]).size()
                     .reset_index(name="n_rows").sort_values("questionid"))

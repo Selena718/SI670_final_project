@@ -29,9 +29,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# Let this file import config.py from the project folder (one level up).
+# Let this file import config.py from the project folder.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
+import config as C
 
 
 # ---------------------------------------------------------------------------
@@ -111,7 +111,6 @@ def clean_long(raw: pd.DataFrame) -> pd.DataFrame:
     df = raw.copy()
 
     # Keep only "Value" rows if the file has a value-type column.
-    # (In this table every row is a percentage "Value", but checking is cheap.)
     if "data_value_type" in df.columns:
         df = df[df["data_value_type"].astype(str).str.strip().str.lower() == "value"]
 
@@ -136,7 +135,7 @@ def clean_long(raw: pd.DataFrame) -> pd.DataFrame:
     # Drop the national "US" rows (an average of states, not a place).
     df = df[~df["state"].isin(C.DROP_LOCATIONS)]
 
-    # --- subgroups (professor's feedback #1) -------------------------------
+    # --- subgroups -------------------------------
     # Use one name for the sex category, then drop non-groups such as
     # "Data not reported" in the income category.
     df["strat_cat"] = df["strat_cat"].replace(C.CATEGORY_RENAME)
@@ -158,7 +157,7 @@ def clean_long(raw: pd.DataFrame) -> pd.DataFrame:
 
     # --- readable variable names ------------------------------------------
     df["var"] = df["qid"].map(C.QUESTION_NAMES)
-    df["var"] = df["var"].fillna("q_" + df["qid"])  # unknown questions -> "q_Q0xx"
+    df["var"] = df["var"].fillna("q_" + df["qid"])
 
     # --- CI width = how uncertain each estimate is (in percentage points) ---
     df["ci_width"] = df["ci_high"] - df["ci_low"]

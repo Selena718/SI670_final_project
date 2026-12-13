@@ -6,8 +6,8 @@ split it by time.
 
 The forecasting setup in one picture
 ------------------------------------
-For each subgroup and each "forecast year" t, we pretend we are standing in
-year t and can only see data up to year t. We predict year t+2.
+For each subgroup and each "forecast year" t, we use information available through
+that year to predict obesity in t+2.
 
       t-4    t-3    t-2    t-1     t   |  t+1   t+2
       [------- features (known) ------]  |        [target]
@@ -31,7 +31,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
+import config as C
 
 OB = C.QUESTION_NAMES.get(C.TARGET_QID, "q_" + C.TARGET_QID)   # "obesity"
 OW = C.QUESTION_NAMES.get("Q037", "overweight")                 # "overweight"
@@ -51,7 +51,7 @@ TRAJ_COLS = [f"traj_tminus{k}" for k in (4, 3, 2, 1)] + ["traj_t"]
 
 def _slope_from_window(window: np.ndarray, min_points: int = 3) -> np.ndarray:
     """
-    Least-squares slope (percentage points per year) of each row of `window`.
+    Calculate the obesity trend in percentage points per year for each row.
 
     `window` has one row per observation and one column per year
     (t-4, t-3, t-2, t-1, t). Missing years (NaN) are skipped. If a row has
@@ -59,7 +59,7 @@ def _slope_from_window(window: np.ndarray, min_points: int = 3) -> np.ndarray:
 
     This is the usual "line of best fit" slope:
         slope = sum((x - x_mean) * (y - y_mean)) / sum((x - x_mean)^2)
-    computed only over the years that are present.
+    It is computed only over the years that are present.
     """
     x = np.arange(-(window.shape[1] - 1), 1, dtype=float)       # [-4, -3, -2, -1, 0]
     present = ~np.isnan(window)
@@ -81,7 +81,10 @@ def _slope_from_window(window: np.ndarray, min_points: int = 3) -> np.ndarray:
 
 def build_model_table(wide: pd.DataFrame) -> pd.DataFrame:
     """
-    Turn the wide panel (one row per subgroup-year) into the modeling table.
+    Build one modeling row per subgroup and forecast year.
+
+    Keep only rows with observed obesity rates in both year t and year t+2,
+    so the baselines and models can be evaluated against the same targets.
 
     Every row = one (subgroup, forecast year t) pair that has
         * an observed obesity value in year t   (needed for every baseline)
@@ -154,10 +157,11 @@ def build_model_table(wide: pd.DataFrame) -> pd.DataFrame:
 
 def numeric_feature_columns(table: pd.DataFrame) -> list:
     """
-    All numeric model inputs. We list them by rule instead of by hand:
-    lags, slope, overweight, behaviour variables (*_t), CI width, sample size.
-    The raw trajectory window (traj_*) is NOT a model input on its own
-    (it would duplicate the lags); it only feeds the slope and the clusters.
+    Select numeric inputs using their column names.
+
+    Include obesity and overweight lags, the obesity trend, behavior measures,
+    confidence interval width, and sample size. The raw trajectory is used to
+    calculate the trend, build the trend baseline, and perform clustering.
     """
     cols = [c for c in table.columns
             if (c.startswith("obesity_lag") or c.startswith("overweight_lag")
@@ -180,10 +184,9 @@ def time_split(table: pd.DataFrame):
 
     Test  = the last N_TEST_TARGET_YEARS target years in the data.
     Train = target years <= (first test year - HORIZON).
-
-    Why leave a gap? A forecast for test year T is made in year T-2. At that
-    moment we only know outcomes up to year T-2. So training labels must be
-    from year T-2 or earlier. Example with data ending in 2024:
+    A forecast for test year T is made in year T-2. We only know outcomes up to year T-2. 
+    So training labels must be from year T-2 or earlier. 
+    Example with data ending in 2024:
         test targets 2023, 2024  -> forecasts made in 2021, 2022
         train targets <= 2021
     A random split would put 2019 and 2021 of the same subgroup on both

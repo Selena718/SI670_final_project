@@ -4,10 +4,10 @@ leakage_checks.py  (owner: Ruoyu Shao)
 Automatic tests that our features never "see the future".
 
 What is data leakage?
-    Leakage = information from the answer sneaks into the inputs. The model
-    then looks great in testing but would fail in real use, because in real
-    life that information does not exist yet. The final-report rubric says
-    points are taken off for leakage, so we test for it every run.
+    Leakage = information from the answer leaks into the inputs. 
+    The model may perform well in testing but fall short in real-world 
+    applications due to the lack of available information.
+    To ensure there is no leakage, we test for it every run.
 
 Each check raises an AssertionError with a clear message if it fails.
 run_pipeline.py calls run_all_checks() after building the features.
@@ -20,8 +20,8 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import config as C  # noqa: E402
-from src.features import OB, TRAJ_COLS  # noqa: E402
+import config as C
+from src.features import OB, TRAJ_COLS
 
 
 def check_lags_match_source(table: pd.DataFrame, wide: pd.DataFrame,
@@ -76,8 +76,7 @@ def check_time_split(train: pd.DataFrame, test: pd.DataFrame) -> None:
 
 def check_cluster_inputs(cluster_input_cols: list) -> None:
     """
-    Professor's feedback #2: the clustering must NOT use the target.
-    The only allowed inputs are the obesity values from t-4 to t.
+    Check that clustering uses only the historical obesity window (t-4 through t).
     """
     extra = set(cluster_input_cols) - set(TRAJ_COLS)
     assert not extra, f"k-means uses columns outside the t-4..t window: {extra}"
