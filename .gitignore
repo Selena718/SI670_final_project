@@ -1,0 +1,8 @@
+# Data files (public, but large; download them with the link in README.md)
+data/raw/*.csv
+data/processed/
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
