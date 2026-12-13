@@ -1,0 +1,123 @@
+column,value,kind,feature,abs_value
+num__obesity_lag0,-1.7283932180547712,coefficient,obesity_lag0,1.7283932180547712
+cat__strat_val_Male,-1.204222348870213,coefficient,strat_val,1.204222348870213
+cat__strat_val_Female,1.1201344811027425,coefficient,strat_val,1.1201344811027425
+cat__strat_val_65 or older,-1.0601417216193056,coefficient,strat_val,1.0601417216193056
+cat__state_FL,-1.011742206409336,coefficient,state,1.011742206409336
+num__obesity_slope,-0.9345411957755824,coefficient,obesity_slope,0.9345411957755824
+cat__strat_val_Non-Hispanic Asian,-0.914864141372188,coefficient,strat_val,0.914864141372188
+cat__state_WV,0.8315000265063905,coefficient,state,0.8315000265063905
+cat__traj_cluster_trend_2,0.8112105831653806,coefficient,traj_cluster,0.8112105831653806
+num__overweight_lag0,0.7969897153142311,coefficient,overweight_lag0,0.7969897153142311
+cat__strat_val_45 - 54,0.7883090573187277,coefficient,strat_val,0.7883090573187277
+num__obesity_lag2,0.7615223348686035,coefficient,obesity_lag2,0.7615223348686035
+cat__state_HI,-0.7313866284377145,coefficient,state,0.7313866284377145
+cat__state_DC,-0.6955775998249718,coefficient,state,0.6955775998249718
+cat__strat_val_College graduate,-0.6541094516232873,coefficient,strat_val,0.6541094516232873
+"cat__strat_val_Less than $15,000",0.6307861223547702,coefficient,strat_val,0.6307861223547702
+cat__state_CO,-0.5973247907785351,coefficient,state,0.5973247907785351
+cat__strat_val_Non-Hispanic Black,0.5666266007115713,coefficient,strat_val,0.5666266007115713
+cat__state_KY,0.5605767559598139,coefficient,state,0.5605767559598139
+cat__region_Midwest,0.5480853826319663,coefficient,region,0.5480853826319663
+cat__state_CA,-0.544362780593129,coefficient,state,0.544362780593129
+cat__region_Northeast,-0.5152189428745143,coefficient,region,0.5152189428745143
+cat__state_AZ,0.5074081115755439,coefficient,state,0.5074081115755439
+cat__strat_val_Some college or technical school,0.49785536203931763,coefficient,strat_val,0.49785536203931763
+cat__traj_cluster_trend_3,-0.46223347209402976,coefficient,traj_cluster,0.46223347209402976
+cat__state_WY,0.38402582758257026,coefficient,state,0.38402582758257026
+cat__strat_val_NH American Indian/Alaska Native,0.3774991333362472,coefficient,strat_val,0.3774991333362472
+cat__state_MA,-0.3682517761024831,coefficient,state,0.3682517761024831
+"cat__strat_val_$75,000 or greater",-0.3631623777899166,coefficient,strat_val,0.3631623777899166
+cat__state_OH,0.3602106026027911,coefficient,state,0.3602106026027911
+cat__region_South,0.3416761052647423,coefficient,region,0.3416761052647423
+cat__state_WI,0.3413018396179302,coefficient,state,0.3413018396179302
+cat__region_West,-0.3343027277992073,coefficient,region,0.3343027277992073
+cat__strat_val_Non-Hispanic White,-0.32283830853305295,coefficient,strat_val,0.32283830853305295
+cat__strat_val_35 - 44,0.320512615371797,coefficient,strat_val,0.320512615371797
+cat__state_PA,0.3182292108857992,coefficient,state,0.3182292108857992
+cat__state_MI,-0.3084208190818094,coefficient,state,0.3084208190818094
+cat__state_AL,0.30334365988800255,coefficient,state,0.30334365988800255
+num__missingindicator_obesity_lag4,-0.2999769203786827,coefficient,obesity_lag4,0.2999769203786827
+num__ci_width_t,-0.2980887201001492,coefficient,ci_width_t,0.2980887201001492
+cat__state_VA,-0.29601611979041786,coefficient,state,0.29601611979041786
+cat__traj_cluster_trend_0,-0.2772264611626783,coefficient,traj_cluster,0.2772264611626783
+num__aerobic_150_t,-0.27200302591182957,coefficient,aerobic_150_t,0.27200302591182957
+cat__state_MN,-0.2672789612839916,coefficient,state,0.2672789612839916
+num__muscle_2days_t,0.2633679666995037,coefficient,muscle_2days_t,0.2633679666995037
+cat__strat_val_Non-Hispanic 2 or more races,0.2578383935956373,coefficient,strat_val,0.2578383935956373
+"cat__strat_val_$15,000 - $24,999",0.25392326941596627,coefficient,strat_val,0.25392326941596627
+cat__strat_val_18 - 24,-0.2504634708489173,coefficient,strat_val,0.2504634708489173
+cat__state_MD,-0.2469654626377431,coefficient,state,0.2469654626377431
+cat__state_UT,0.24625084602661979,coefficient,state,0.24625084602661979
+cat__state_NC,-0.23761149745233437,coefficient,state,0.23761149745233437
+cat__state_OK,0.23587507606628116,coefficient,state,0.23587507606628116
+cat__strat_cat_Income,0.23574969624716258,coefficient,strat_cat,0.23574969624716258
+cat__state_DE,0.2282370400153602,coefficient,state,0.2282370400153602
+cat__state_AK,0.2281731483797211,coefficient,state,0.2281731483797211
+num__veg_lt1_t,-0.22690607613597447,coefficient,veg_lt1_t,0.22690607613597447
+num__aerobic150_muscle_t,-0.2245556678343625,coefficient,aerobic150_muscle_t,0.2245556678343625
+num__log_n_t,-0.22279682070739548,coefficient,log_n_t,0.22279682070739548
+cat__state_AR,0.2108480719045,coefficient,state,0.2108480719045
+cat__state_TN,0.20724986486024238,coefficient,state,0.20724986486024238
+cat__state_IA,0.2046082816736384,coefficient,state,0.2046082816736384
+num__no_leisure_pa_t,0.19669232197031322,coefficient,no_leisure_pa_t,0.19669232197031322
+cat__state_NY,-0.19537222930570747,coefficient,state,0.19537222930570747
+"cat__strat_val_$50,000 - $74,999",-0.19171668937589265,coefficient,strat_val,0.19171668937589265
+num__fruit_lt1_t,0.1913127157635089,coefficient,fruit_lt1_t,0.1913127157635089
+"cat__strat_val_$35,000 - $49,999",-0.18010966386155516,coefficient,strat_val,0.18010966386155516
+cat__state_VT,-0.17815073955034846,coefficient,state,0.17815073955034846
+cat__state_NM,0.17203919568468135,coefficient,state,0.17203919568468135
+num__obesity_lag4,-0.1669994948781405,coefficient,obesity_lag4,0.1669994948781405
+cat__state_ME,0.16043923841157332,coefficient,state,0.16043923841157332
+cat__strat_cat_Age (years),-0.158484928678308,coefficient,strat_cat,0.158484928678308
+cat__state_NE,0.15776296423070602,coefficient,state,0.15776296423070602
+cat__state_ID,0.14827133134179116,coefficient,state,0.14827133134179116
+cat__state_MT,-0.14256682886189773,coefficient,state,0.14256682886189773
+cat__state_MS,0.13323078765501728,coefficient,state,0.13323078765501728
+cat__strat_val_NH Hawaiian/Pacific Islander,0.13156599673056685,coefficient,strat_val,0.13156599673056685
+cat__state_IL,-0.1279582057086636,coefficient,state,0.1279582057086636
+cat__state_SD,0.12770708193737962,coefficient,state,0.12770708193737962
+cat__strat_cat_Race/Ethnicity,0.1275832287203764,coefficient,strat_cat,0.1275832287203764
+cat__state_RI,-0.12700016862007574,coefficient,state,0.12700016862007574
+num__missingindicator_veg_lt1_t,-0.1235707310574073,coefficient,veg_lt1_t,0.1235707310574073
+cat__strat_val_25 - 34,0.11962423025880099,coefficient,strat_val,0.11962423025880099
+num__missingindicator_fruit_lt1_t,-0.11465324698796367,coefficient,fruit_lt1_t,0.11465324698796367
+cat__state_LA,0.11002870999953036,coefficient,state,0.11002870999953036
+cat__strat_cat_Education,-0.08745865776559553,coefficient,strat_cat,0.08745865776559553
+"cat__strat_val_$25,000 - $34,999",0.08602903550378857,coefficient,strat_val,0.08602903550378857
+cat__strat_cat_Sex,-0.08408786776747557,coefficient,strat_cat,0.08408786776747557
+cat__state_GA,0.0840801113746678,coefficient,state,0.0840801113746678
+cat__state_SC,-0.08366141077295712,coefficient,state,0.08366141077295712
+cat__state_OR,0.07709431589508929,coefficient,state,0.07709431589508929
+cat__strat_val_55 - 64,-0.07632563915941167,coefficient,strat_val,0.07632563915941167
+cat__traj_cluster_trend_1,-0.07326760826847371,coefficient,traj_cluster,0.07326760826847371
+cat__state_PR,-0.07222157274499141,coefficient,state,0.07222157274499141
+cat__state_KS,0.06974000433487938,coefficient,state,0.06974000433487938
+num__missingindicator_aerobic150_muscle_t,0.06464432957154131,coefficient,aerobic150_muscle_t,0.06464432957154131
+cat__state_NV,-0.0631141294753597,coefficient,state,0.0631141294753597
+cat__strat_val_High school graduate,0.05688751722343277,coefficient,strat_val,0.05688751722343277
+num__missingindicator_overweight_lag2,-0.04900041264874291,coefficient,overweight_lag2,0.04900041264874291
+num__missingindicator_obesity_lag2,-0.049000412648738376,coefficient,obesity_lag2,0.049000412648738376
+num__overweight_lag2,0.04689944325124563,coefficient,overweight_lag2,0.04689944325124563
+cat__state_CT,-0.04624039252817022,coefficient,state,0.04624039252817022
+cat__state_NJ,-0.0434771897285981,coefficient,state,0.0434771897285981
+cat__region_Territory,-0.04023981722297845,coefficient,region,0.04023981722297845
+cat__state_MO,-0.03624603467677453,coefficient,state,0.03624603467677453
+cat__state_NH,-0.03539489633650268,coefficient,state,0.03539489633650268
+cat__strat_cat_Total,-0.03330147075615929,coefficient,strat_cat,0.03330147075615929
+cat__strat_val_Total,-0.03330147075615865,coefficient,strat_val,0.03330147075615865
+cat__state_GU,0.03198175552201232,coefficient,state,0.03198175552201232
+num__aerobic_300_t,0.02643799976289676,coefficient,aerobic_300_t,0.02643799976289676
+cat__strat_val_Hispanic,0.025432370582899114,coefficient,strat_val,0.025432370582899114
+cat__state_IN,0.02241456830673453,coefficient,state,0.02241456830673453
+cat__state_WA,-0.01881034613857255,coefficient,state,0.01881034613857255
+num__missingindicator_no_leisure_pa_t,-0.017567422816620642,coefficient,no_leisure_pa_t,0.017567422816620642
+num__missingindicator_muscle_2days_t,-0.016413127786420036,coefficient,muscle_2days_t,0.016413127786420036
+num__missingindicator_aerobic_300_t,-0.01545664016950825,coefficient,aerobic_300_t,0.01545664016950825
+cat__strat_val_Less than high school,0.011907914594932957,coefficient,strat_val,0.011907914594932957
+cat__state_TX,0.008280297922701076,coefficient,state,0.008280297922701076
+cat__strat_val_Non-Hispanic Other,0.006323183668695247,coefficient,strat_val,0.006323183668695247
+cat__state_ND,0.004244060679121833,coefficient,state,0.004244060679121833
+num__missingindicator_obesity_slope,0.0037391789696124313,coefficient,obesity_slope,0.0037391789696124313
+num__missingindicator_aerobic_150_t,0.0016025482366901398,coefficient,aerobic_150_t,0.0016025482366901398
+cat__traj_cluster_insufficient_history,0.001516958359923925,coefficient,traj_cluster,0.001516958359923925

@@ -1,0 +1,5 @@
+Train rows 12,525 | test rows 2,427 | test target years [2024, 2025] | k-means k=4
+Best model (by CV): Gradient boosting + clusters | test MAE 2.797 pp | Persistence MAE 3.114 | Linear trend MAE 5.481
+Success rule met by: ['Ridge', 'Gradient boosting', 'Ridge + clusters', 'Gradient boosting + clusters']
+Best classifier: Logistic regression | PR-AUC 0.563 (random guess 0.274) | F1 0.548
+Total run time: 7.7 min

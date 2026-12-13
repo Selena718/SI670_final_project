@@ -1,0 +1,123 @@
+column,value,kind,feature,abs_value
+num__obesity_lag0,0.1142,importance,obesity_lag0,0.1142
+num__obesity_lag2,0.060866666666666666,importance,obesity_lag2,0.060866666666666666
+num__obesity_slope,0.05726666666666667,importance,obesity_slope,0.05726666666666667
+num__overweight_lag0,0.05653333333333333,importance,overweight_lag0,0.05653333333333333
+num__no_leisure_pa_t,0.053733333333333334,importance,no_leisure_pa_t,0.053733333333333334
+num__muscle_2days_t,0.05333333333333334,importance,muscle_2days_t,0.05333333333333334
+num__ci_width_t,0.05146666666666667,importance,ci_width_t,0.05146666666666667
+num__log_n_t,0.047466666666666664,importance,log_n_t,0.047466666666666664
+num__aerobic_300_t,0.042666666666666665,importance,aerobic_300_t,0.042666666666666665
+num__aerobic_150_t,0.039,importance,aerobic_150_t,0.039
+num__fruit_lt1_t,0.0382,importance,fruit_lt1_t,0.0382
+num__overweight_lag2,0.03746666666666667,importance,overweight_lag2,0.03746666666666667
+num__aerobic150_muscle_t,0.0316,importance,aerobic150_muscle_t,0.0316
+num__veg_lt1_t,0.029933333333333333,importance,veg_lt1_t,0.029933333333333333
+num__obesity_lag4,0.028666666666666667,importance,obesity_lag4,0.028666666666666667
+num__missingindicator_obesity_lag4,0.012066666666666667,importance,obesity_lag4,0.012066666666666667
+cat__state_FL,0.0092,importance,state,0.0092
+cat__strat_val_65 or older,0.007866666666666666,importance,strat_val,0.007866666666666666
+cat__traj_cluster_trend_2,0.007533333333333334,importance,traj_cluster,0.007533333333333334
+cat__strat_val_45 - 54,0.0071333333333333335,importance,strat_val,0.0071333333333333335
+cat__region_West,0.006866666666666667,importance,region,0.006866666666666667
+cat__region_Midwest,0.006866666666666667,importance,region,0.006866666666666667
+cat__region_Northeast,0.006466666666666667,importance,region,0.006466666666666667
+num__missingindicator_fruit_lt1_t,0.005066666666666666,importance,fruit_lt1_t,0.005066666666666666
+cat__state_WV,0.004933333333333333,importance,state,0.004933333333333333
+cat__strat_val_Non-Hispanic Black,0.004933333333333333,importance,strat_val,0.004933333333333333
+cat__traj_cluster_trend_3,0.004933333333333333,importance,traj_cluster,0.004933333333333333
+cat__strat_val_Some college or technical school,0.004933333333333333,importance,strat_val,0.004933333333333333
+num__missingindicator_veg_lt1_t,0.0046,importance,veg_lt1_t,0.0046
+cat__state_NY,0.0046,importance,state,0.0046
+cat__traj_cluster_trend_1,0.0046,importance,traj_cluster,0.0046
+cat__state_OH,0.004533333333333334,importance,state,0.004533333333333334
+cat__strat_cat_Sex,0.0044,importance,strat_cat,0.0044
+cat__state_HI,0.004266666666666667,importance,state,0.004266666666666667
+cat__state_KY,0.0042,importance,state,0.0042
+cat__state_SD,0.0042,importance,state,0.0042
+num__missingindicator_obesity_lag2,0.004066666666666666,importance,obesity_lag2,0.004066666666666666
+cat__strat_val_NH American Indian/Alaska Native,0.004,importance,strat_val,0.004
+cat__state_VA,0.003933333333333333,importance,state,0.003933333333333333
+cat__state_AZ,0.0037333333333333333,importance,state,0.0037333333333333333
+cat__state_IA,0.003533333333333333,importance,state,0.003533333333333333
+cat__strat_cat_Income,0.0034666666666666665,importance,strat_cat,0.0034666666666666665
+cat__state_CA,0.0033333333333333335,importance,state,0.0033333333333333335
+"cat__strat_val_Less than $15,000",0.0033333333333333335,importance,strat_val,0.0033333333333333335
+cat__state_ND,0.003266666666666667,importance,state,0.003266666666666667
+cat__state_KS,0.003266666666666667,importance,state,0.003266666666666667
+cat__region_South,0.003266666666666667,importance,region,0.003266666666666667
+cat__state_AK,0.0032,importance,state,0.0032
+cat__strat_val_Male,0.0031333333333333335,importance,strat_val,0.0031333333333333335
+cat__strat_val_Non-Hispanic Asian,0.0031333333333333335,importance,strat_val,0.0031333333333333335
+cat__state_WI,0.0031333333333333335,importance,state,0.0031333333333333335
+cat__traj_cluster_trend_0,0.0028,importance,traj_cluster,0.0028
+cat__state_TX,0.0028,importance,state,0.0028
+cat__state_NJ,0.0028,importance,state,0.0028
+cat__state_DE,0.0026666666666666666,importance,state,0.0026666666666666666
+cat__state_MA,0.0026666666666666666,importance,state,0.0026666666666666666
+cat__state_DC,0.0026,importance,state,0.0026
+cat__state_MT,0.002533333333333333,importance,state,0.002533333333333333
+cat__strat_val_35 - 44,0.002533333333333333,importance,strat_val,0.002533333333333333
+cat__state_UT,0.0024,importance,state,0.0024
+cat__state_WY,0.0023333333333333335,importance,state,0.0023333333333333335
+cat__state_IL,0.002266666666666667,importance,state,0.002266666666666667
+cat__state_OR,0.002266666666666667,importance,state,0.002266666666666667
+cat__state_CO,0.0021333333333333334,importance,state,0.0021333333333333334
+cat__strat_val_College graduate,0.0021333333333333334,importance,strat_val,0.0021333333333333334
+cat__strat_cat_Race/Ethnicity,0.0020666666666666667,importance,strat_cat,0.0020666666666666667
+cat__strat_val_Female,0.0020666666666666667,importance,strat_val,0.0020666666666666667
+cat__state_MN,0.002,importance,state,0.002
+cat__state_AL,0.0019333333333333333,importance,state,0.0019333333333333333
+cat__state_VT,0.0018666666666666666,importance,state,0.0018666666666666666
+"cat__strat_val_$35,000 - $49,999",0.0018666666666666666,importance,strat_val,0.0018666666666666666
+cat__state_NE,0.0018666666666666666,importance,state,0.0018666666666666666
+cat__state_AR,0.0017333333333333333,importance,state,0.0017333333333333333
+cat__state_GA,0.0016666666666666668,importance,state,0.0016666666666666668
+cat__strat_val_Less than high school,0.0016,importance,strat_val,0.0016
+cat__strat_val_High school graduate,0.0016,importance,strat_val,0.0016
+cat__state_MI,0.0015333333333333334,importance,state,0.0015333333333333334
+cat__state_OK,0.0014,importance,state,0.0014
+cat__strat_val_Non-Hispanic 2 or more races,0.0014,importance,strat_val,0.0014
+cat__strat_cat_Age (years),0.0013333333333333333,importance,strat_cat,0.0013333333333333333
+cat__state_NV,0.0013333333333333333,importance,state,0.0013333333333333333
+cat__state_TN,0.0013333333333333333,importance,state,0.0013333333333333333
+cat__state_CT,0.0012666666666666666,importance,state,0.0012666666666666666
+cat__state_NM,0.0012,importance,state,0.0012
+num__missingindicator_obesity_slope,0.0010666666666666667,importance,obesity_slope,0.0010666666666666667
+cat__strat_val_55 - 64,0.001,importance,strat_val,0.001
+"cat__strat_val_$15,000 - $24,999",0.001,importance,strat_val,0.001
+cat__state_WA,0.001,importance,state,0.001
+cat__state_RI,0.001,importance,state,0.001
+"cat__strat_val_$75,000 or greater",0.0009333333333333333,importance,strat_val,0.0009333333333333333
+cat__strat_val_18 - 24,0.0009333333333333333,importance,strat_val,0.0009333333333333333
+cat__state_ME,0.0008666666666666666,importance,state,0.0008666666666666666
+cat__state_ID,0.0008666666666666666,importance,state,0.0008666666666666666
+"cat__strat_val_$50,000 - $74,999",0.0008,importance,strat_val,0.0008
+cat__strat_val_25 - 34,0.0007333333333333333,importance,strat_val,0.0007333333333333333
+cat__state_MD,0.0006,importance,state,0.0006
+cat__state_NC,0.0006,importance,state,0.0006
+cat__state_PA,0.0006,importance,state,0.0006
+cat__state_SC,0.00046666666666666666,importance,state,0.00046666666666666666
+cat__strat_cat_Education,0.00046666666666666666,importance,strat_cat,0.00046666666666666666
+cat__state_NH,0.00046666666666666666,importance,state,0.00046666666666666666
+cat__state_MS,0.0003333333333333333,importance,state,0.0003333333333333333
+cat__region_Territory,0.0003333333333333333,importance,region,0.0003333333333333333
+cat__state_IN,0.0003333333333333333,importance,state,0.0003333333333333333
+cat__strat_val_Non-Hispanic White,0.0003333333333333333,importance,strat_val,0.0003333333333333333
+cat__state_MO,0.0002666666666666667,importance,state,0.0002666666666666667
+"cat__strat_val_$25,000 - $34,999",0.0002666666666666667,importance,strat_val,0.0002666666666666667
+cat__strat_cat_Total,0.00013333333333333334,importance,strat_cat,0.00013333333333333334
+cat__strat_val_Hispanic,0.00013333333333333334,importance,strat_val,0.00013333333333333334
+cat__state_GU,6.666666666666667e-05,importance,state,6.666666666666667e-05
+num__missingindicator_aerobic_300_t,0.0,importance,aerobic_300_t,0.0
+num__missingindicator_no_leisure_pa_t,0.0,importance,no_leisure_pa_t,0.0
+num__missingindicator_muscle_2days_t,0.0,importance,muscle_2days_t,0.0
+num__missingindicator_aerobic150_muscle_t,0.0,importance,aerobic150_muscle_t,0.0
+cat__state_LA,0.0,importance,state,0.0
+num__missingindicator_aerobic_150_t,0.0,importance,aerobic_150_t,0.0
+num__missingindicator_overweight_lag2,0.0,importance,overweight_lag2,0.0
+cat__state_PR,0.0,importance,state,0.0
+cat__strat_val_Non-Hispanic Other,0.0,importance,strat_val,0.0
+cat__strat_val_NH Hawaiian/Pacific Islander,0.0,importance,strat_val,0.0
+cat__traj_cluster_insufficient_history,0.0,importance,traj_cluster,0.0
+cat__strat_val_Total,0.0,importance,strat_val,0.0

@@ -1,0 +1,73 @@
+{
+  "regression_best_params": {
+    "Ridge": {
+      "model__alpha": 100
+    },
+    "kNN": {
+      "model__n_neighbors": 30,
+      "model__weights": "distance"
+    },
+    "Random forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.33,
+      "model__min_samples_leaf": 5,
+      "model__n_estimators": 200
+    },
+    "Gradient boosting": {
+      "model__learning_rate": 0.03,
+      "model__n_estimators": 500,
+      "model__num_leaves": 31
+    },
+    "Ridge + clusters": {
+      "model__alpha": 100
+    },
+    "kNN + clusters": {
+      "model__n_neighbors": 30,
+      "model__weights": "distance"
+    },
+    "Random forest + clusters": {
+      "model__max_depth": null,
+      "model__max_features": 0.33,
+      "model__min_samples_leaf": 5,
+      "model__n_estimators": 200
+    },
+    "Gradient boosting + clusters": {
+      "model__learning_rate": 0.03,
+      "model__n_estimators": 500,
+      "model__num_leaves": 31
+    }
+  },
+  "regression_cv_mae": {
+    "Ridge": 2.4494585681376613,
+    "kNN": 2.598426873960725,
+    "Random forest": 2.469977821282234,
+    "Gradient boosting": 2.3798966630582745,
+    "Ridge + clusters": 2.4229384686896127,
+    "kNN + clusters": 2.5631356354629746,
+    "Random forest + clusters": 2.4408866497075907,
+    "Gradient boosting + clusters": 2.3562201937654477
+  },
+  "classification_best_params": {
+    "Logistic regression": {
+      "model__C": 0.1
+    },
+    "kNN": {
+      "model__n_neighbors": 60,
+      "model__weights": "distance"
+    },
+    "Random forest": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5,
+      "model__n_estimators": 200
+    },
+    "Gradient boosting": {
+      "model__learning_rate": 0.03,
+      "model__n_estimators": 500,
+      "model__num_leaves": 31
+    }
+  },
+  "kmeans_k": 4,
+  "target_mode": "change",
+  "cv_group_by": "state",
+  "lightgbm_used": true
+}

@@ -1,0 +1,28 @@
+strat_cat,strat_val,n_rows
+Age (years),18 - 24,4024
+Age (years),25 - 34,4024
+Age (years),35 - 44,4024
+Age (years),45 - 54,4024
+Age (years),55 - 64,4024
+Age (years),65 or older,4024
+Education,College graduate,4024
+Education,High school graduate,4024
+Education,Less than high school,4023
+Education,Some college or technical school,4024
+Income,"$15,000 - $24,999",4024
+Income,"$25,000 - $34,999",4024
+Income,"$35,000 - $49,999",4024
+Income,"$50,000 - $74,999",4019
+Income,"$75,000 or greater",4024
+Income,"Less than $15,000",4024
+Race/Ethnicity,Hispanic,3908
+Race/Ethnicity,NH American Indian/Alaska Native,2521
+Race/Ethnicity,NH Hawaiian/Pacific Islander,215
+Race/Ethnicity,Non-Hispanic 2 or more races,3680
+Race/Ethnicity,Non-Hispanic Asian,2662
+Race/Ethnicity,Non-Hispanic Black,3248
+Race/Ethnicity,Non-Hispanic Other,1296
+Race/Ethnicity,Non-Hispanic White,3962
+Sex,Female,4024
+Sex,Male,4024
+Total,Total,4024
