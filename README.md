@@ -78,9 +78,6 @@ plus a short `results/summary.txt`.
 
 ## 6. Code origin
 
-*TODO before submission:* the course requires at least 75% original code
-and asks us to mark any code that is not our own. List here which files or
-functions were written by the team, which were adapted from other sources
-(with links), and any AI assistance, following the course policy.
-Libraries (pandas, scikit-learn, LightGBM, matplotlib) are used only
+All files were written by the team.
+Libraries (pandas, scikit-learn, LightGBM, matplotlib) are used
 through their public APIs.
